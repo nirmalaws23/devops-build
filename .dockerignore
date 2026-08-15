@@ -1,0 +1,9 @@
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+Jenkinsfile
+build.sh
+deploy.sh
+README.md
+*.log
