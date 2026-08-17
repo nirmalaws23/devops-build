@@ -1,7 +1,7 @@
 #!/bin/bash
 
-IMAGE_NAME="nirmal1126/dev"
-IMAGE_TAG="latest"
+IMAGE_NAME="${IMAGE_NAME:-nirmal1126/dev}"
+IMAGE_TAG="${IMAGE_TAG:-latest}"
 
 echo "Deploying Docker image: ${IMAGE_NAME}:${IMAGE_TAG}"
 
